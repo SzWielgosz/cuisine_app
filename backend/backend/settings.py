@@ -29,7 +29,7 @@ DEBUG = True
 
 ALLOWED_HOSTS = []
 
-AUTH_USER_MODEL = 'api.User'
+AUTH_USER_MODEL = 'users.User'
 
 EMAIL_BACKEND = 'django.core.mail.backends.smtp.EmailBackend'
 EMAIL_HOST = 'mailhog'
@@ -41,7 +41,11 @@ EMAIL_HOST_USER = ''
 # Application definition
 
 INSTALLED_APPS = [
-    'api',
+    'core',
+    'users',
+    'recipes',
+    'interactions',
+    'django_rename_app',
     'rest_framework',
     'rest_framework_simplejwt.token_blacklist',
     'django.contrib.admin',

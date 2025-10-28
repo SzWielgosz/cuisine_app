@@ -16,7 +16,9 @@ Including another URLconf
 """
 from django.contrib import admin
 from django.urls import path
-from api.views import *
+from interactions.views import *
+from recipes.views import *
+from users.views import *
 from rest_framework_simplejwt.views import (
     TokenObtainPairView,
     TokenRefreshView
